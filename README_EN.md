@@ -1,5 +1,9 @@
 # viral-lens
 
+[![Tests](https://github.com/wenye12911518/viral-lens/actions/workflows/tests.yml/badge.svg)](https://github.com/wenye12911518/viral-lens/actions/workflows/tests.yml) · [中文](README.md)
+
+[Codex Practical Skills](https://github.com/wenye12911518/codex-practical-skills) packaged this project for a [release check](https://github.com/wenye12911518/codex-practical-skills/blob/main/CASE_STUDY.md) covering extraction, unit tests and a four-second render.
+
 Compare video metrics within platform, author, content type and observation age.
 
 CSV or JSON → validation → cohort statistics → HTML and optional storyboard

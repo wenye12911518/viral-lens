@@ -1,5 +1,9 @@
 # Viral Lens · 哪些视频值得复盘？
 
+[![Tests](https://github.com/wenye12911518/viral-lens/actions/workflows/tests.yml/badge.svg)](https://github.com/wenye12911518/viral-lens/actions/workflows/tests.yml) · [English](README_EN.md)
+
+使用 [Codex Practical Skills](https://github.com/wenye12911518/codex-practical-skills) 对本项目进行打包、解包和单元测试。[查看发布验证与 4 秒短片复现步骤](https://github.com/wenye12911518/codex-practical-skills/blob/main/CASE_STUDY.md)。
+
 本地读取 CSV、JSON 数组或包含 posts 数组的对象。无需 API、账号或第三方 Python 包。使用 Python 3.12，在本目录运行：
 
 ~~~sh

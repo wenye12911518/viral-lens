@@ -1,0 +1,21 @@
+name: Tests
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B -m unittest -v
+      - name: Check demo storyboard
+        run: |
+          python -B lens.py demo.csv report
+          python -c "import json, pathlib; s=json.loads(pathlib.Path('report/story.json').read_text(encoding='utf8')); assert s['scenes'][0]['percent']==5"
