@@ -53,3 +53,13 @@ python lens.py demo.csv report
 ~~~
 
 汇总数字和行号可能识别业务。不要分享原始数据或未经审核的报告。 运行结果请存到仓库外或 private/。命令行功能无需智能体。
+
+## 版本与演示 · v1.0.1
+
+从七条虚构记录生成 HTML 报告与 JSON 分镜。
+
+[下载与校验](https://github.com/wenye12911518/viral-lens/releases/tag/v1.0.1) · [MP4](https://github.com/wenye12911518/viral-lens/releases/download/v1.0.1/demo.mp4) · [PNG](https://github.com/wenye12911518/viral-lens/releases/download/v1.0.1/preview.png)
+
+![从七条虚构记录生成 HTML 报告与 JSON 分镜。](https://github.com/wenye12911518/viral-lens/releases/download/v1.0.1/preview.png)
+
+[Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
