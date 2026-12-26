@@ -34,7 +34,7 @@ python scene-reel/reel.py run01/analysis/story.json run01/horizontal --font msyh
 
 按发布时刻排序，取同组严格早于目标发布时间的最近 20 条，排除同时发布的记录。分组包含平台、作者、类型和观察小时。历史不足 5 条或中位数为零时不判异常。播放量至少为中位数 3 倍且不低于中位数加 3 倍绝对中位差，才进入候选。播放不足 500 或观察小时未知时仅列为待复核。这些是启发式阈值，不能预测推荐算法。报告按行号关联源数据，省略账号和标题。
 
-可选 Skill 位于 skills/viral-lens。原创代码采用 [MITNC-1.0](LICENSE)，含使用主体限制。[来源与兼容性](NOTICE.md)
+可选 Skill 位于 skills/viral-lens。原创代码采用 [MIT 许可证](LICENSE)。[来源与兼容性](NOTICE.md)
 
 ## 本地部署与配置 · 视频表现复盘
 
@@ -48,4 +48,4 @@ CSV / JSON → 校验与去重 → 分组中位数与波动 → 本地报告 →
 python lens.py demo.csv report
 ~~~
 
-汇总数字和行号可能识别业务。不要分享原始数据或未经审核的报告。 运行结果请存到仓库外或 private/。命令行功能无需智能体。MITNC-1.0 对使用主体有限制，见 [协议来源](https://github.com/the-shop/mitnc/blob/main/versions/MITNC-1.0/LICENSE)。
+汇总数字和行号可能识别业务。不要分享原始数据或未经审核的报告。 运行结果请存到仓库外或 private/。命令行功能无需智能体。

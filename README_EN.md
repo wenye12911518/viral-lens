@@ -32,4 +32,4 @@ Demo row 6 has **8.2×** the historical median views and a **5%** save rate (41 
 
 No `story.json` with your own data? Check for at least five earlier records in the same group, known observation hours and a save count on a shortlisted spike. To test rendering independently, use `scene-reel/demo.json`. [Extended workflow in Chinese](WORKFLOW.md)
 
-Original work is under [MIT + NO CLAUDE](LICENSE), which restricts eligible users. See [credits](NOTICE.md), [security](SECURITY.md) and [Chinese documentation](README.md).
+Original work is under the [MIT License](LICENSE). See [credits](NOTICE.md), [security](SECURITY.md) and [Chinese documentation](README.md).
