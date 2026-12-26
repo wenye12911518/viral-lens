@@ -9,7 +9,22 @@ python -B -m unittest
 
 打开 report/index.html 查看排序，metrics.json 留作下一轮比较。输出目录必须尚不存在。示例是虚构数据。
 
-**配合 Scene Reel 使用**　将 report/story.json 转成竖屏数据短片或横屏复盘卡，避免手动录入百分比。[联动教程、实测样例与 AI 提示词](WORKFLOW.md)
+## 与 Scene Reel 联动
+
+用 [Scene Reel](https://github.com/wenye12911518/scene-reel) 把分析结果做成复盘短片。打开 `run01/analysis/index.html` 核对数据后，再用自动导出的 `story.json` 渲染，无需重新填写百分比。
+
+将两个项目目录命名为 `viral-lens` 和 `scene-reel`，放在同一父目录。**在父目录运行**以下命令。准备 Python 3.12 和支持 libx264 的 FFmpeg，将 FFmpeg 加入 PATH。Windows 示例使用微软雅黑，其他环境请将 `msyh.ttc` 换成有权使用的中文字体路径。再次运行时将所有 `run01` 换成新目录名。
+
+~~~sh
+python -m pip install -r scene-reel/requirements.txt
+python viral-lens/lens.py viral-lens/demo.csv run01/analysis
+python scene-reel/reel.py run01/analysis/story.json run01/vertical --font msyh.ttc
+python scene-reel/reel.py run01/analysis/story.json run01/horizontal --font msyh.ttc --wide
+~~~
+
+示例第 6 条记录的播放量为历史中位数的 **8.2 倍**，收藏率为 **5%**（41 ÷ 820）。`run01/vertical` 和 `run01/horizontal` 各生成一段 4 秒的 `film.mp4`、字幕 `film.srt` 和预览图 `preview.png`。
+
+若自有数据没有生成 `story.json`，检查同组是否有至少 5 条历史记录、是否填写观察小时，以及入选的异常增长记录是否有收藏数。可先用 `scene-reel/demo.json` 测试渲染。[查看联动教程和 AI 提示词](WORKFLOW.md)
 
 ## 准备数据
 
